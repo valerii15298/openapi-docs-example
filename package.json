@@ -22,5 +22,10 @@
     "typescript": "^5.9.3",
     "vite": "npm:rolldown-vite@latest"
   },
-  "prettier": {}
+  "prettier": {},
+  "pnpm": {
+    "patchedDependencies": {
+      "monaco-editor": "patches/monaco-editor.patch"
+    }
+  }
 }

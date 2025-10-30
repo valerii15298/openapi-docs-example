@@ -4,6 +4,11 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  monaco-editor:
+    hash: vg6vtwlwghnrmbknmqz4x62h5a
+    path: patches/monaco-editor.patch
+
 importers:
 
   .:
@@ -13,10 +18,10 @@ importers:
         version: 0.0.4(@hookform/resolvers@5.2.2(react-hook-form@7.65.0(react@19.2.0)))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.0(react@19.2.0))(react-hook-form@7.65.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(zod@4.1.11)
       monaco-editor:
         specifier: ^0.54.0
-        version: 0.54.0
+        version: 0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)
       openapi-docs:
         specifier: ^0.0.2
-        version: 0.0.2(@sane-ts/shadcn-ui@0.0.4(@hookform/resolvers@5.2.2(react-hook-form@7.65.0(react@19.2.0)))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.0(react@19.2.0))(react-hook-form@7.65.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(zod@4.1.11))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(monaco-editor@0.54.0)(monaco-yaml@5.4.0(monaco-editor@0.54.0))(openapi-types@12.1.3)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(typescript@5.9.3)
+        version: 0.0.2(@sane-ts/shadcn-ui@0.0.4(@hookform/resolvers@5.2.2(react-hook-form@7.65.0(react@19.2.0)))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.0(react@19.2.0))(react-hook-form@7.65.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(zod@4.1.11))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a))(monaco-yaml@5.4.0(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)))(openapi-types@12.1.3)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(typescript@5.9.3)
       react:
         specifier: ^19.1.1
         version: 19.2.0
@@ -4602,7 +4607,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  monaco-editor@0.54.0:
+  monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a):
     dependencies:
       dompurify: 3.1.7
       marked: 14.0.0
@@ -4619,18 +4624,18 @@ snapshots:
 
   monaco-types@0.1.0: {}
 
-  monaco-worker-manager@2.0.1(monaco-editor@0.54.0):
+  monaco-worker-manager@2.0.1(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)):
     dependencies:
-      monaco-editor: 0.54.0
+      monaco-editor: 0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)
 
-  monaco-yaml@5.4.0(monaco-editor@0.54.0):
+  monaco-yaml@5.4.0(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)):
     dependencies:
       jsonc-parser: 3.3.1
-      monaco-editor: 0.54.0
+      monaco-editor: 0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)
       monaco-languageserver-types: 0.4.0
       monaco-marker-data-provider: 1.2.4
       monaco-types: 0.1.0
-      monaco-worker-manager: 2.0.1(monaco-editor@0.54.0)
+      monaco-worker-manager: 2.0.1(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a))
       path-browserify: 1.0.1
       prettier: 3.6.2
       vscode-languageserver-textdocument: 1.0.12
@@ -4653,7 +4658,7 @@ snapshots:
 
   object-assign@4.1.1: {}
 
-  openapi-docs@0.0.2(@sane-ts/shadcn-ui@0.0.4(@hookform/resolvers@5.2.2(react-hook-form@7.65.0(react@19.2.0)))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.0(react@19.2.0))(react-hook-form@7.65.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(zod@4.1.11))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(monaco-editor@0.54.0)(monaco-yaml@5.4.0(monaco-editor@0.54.0))(openapi-types@12.1.3)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(typescript@5.9.3):
+  openapi-docs@0.0.2(@sane-ts/shadcn-ui@0.0.4(@hookform/resolvers@5.2.2(react-hook-form@7.65.0(react@19.2.0)))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.0(react@19.2.0))(react-hook-form@7.65.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(zod@4.1.11))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a))(monaco-yaml@5.4.0(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)))(openapi-types@12.1.3)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(typescript@5.9.3):
     dependencies:
       '@readme/openapi-parser': 5.2.0(openapi-types@12.1.3)
       '@sane-ts/shadcn-ui': 0.0.4(@hookform/resolvers@5.2.2(react-hook-form@7.65.0(react@19.2.0)))(@types/react-dom@19.2.2(@types/react@19.2.2))(@types/react@19.2.2)(react-dom@19.2.0(react@19.2.0))(react-hook-form@7.65.0(react@19.2.0))(react@19.2.0)(tailwindcss@4.1.16)(zod@4.1.11)
@@ -4669,8 +4674,8 @@ snapshots:
       allof-merge: 0.6.7
       content-type: 1.0.5
       marked: 16.4.1
-      monaco-editor: 0.54.0
-      monaco-yaml: 5.4.0(monaco-editor@0.54.0)
+      monaco-editor: 0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a)
+      monaco-yaml: 5.4.0(monaco-editor@0.54.0(patch_hash=vg6vtwlwghnrmbknmqz4x62h5a))
       react: 19.2.0
       react-dom: 19.2.0(react@19.2.0)
       react-hook-form: 7.65.0(react@19.2.0)
